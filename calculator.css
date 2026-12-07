@@ -5,3 +5,4 @@
 .table-scroll{overflow-x:auto}.table-scroll:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.results table{min-width:18rem}
 
 .workspace>*{min-width:0}fieldset{min-inline-size:0}legend{max-width:100%}input,select{min-width:0}.check input{flex-shrink:0}.table-scroll{max-width:100%}
+.more-apps{flex-basis:100%}.more-apps h2{font-size:.95rem;margin:0 0 6px;color:var(--ink)}.more-apps ul{list-style:none;margin:0 0 8px;padding:0;line-height:1.5}.more-apps li{margin:3px 0}
